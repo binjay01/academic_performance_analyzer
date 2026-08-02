@@ -1,0 +1,20 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Outputs & local inputs (keep folder, ignore PDFs you drop in)
+output/*
+!output/.gitkeep
+input/*
+!input/.gitkeep
+!input/README.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
